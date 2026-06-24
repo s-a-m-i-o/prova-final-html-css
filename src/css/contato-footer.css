@@ -1,6 +1,5 @@
 .contato {
     padding: var(--espaco-section);
-    background-color: var(--principal);
     color: var(--fundo);text-align: center;
     width: 100%;
     min-height: 500px;
