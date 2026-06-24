@@ -1,0 +1,23 @@
+@keyframes lumus {
+    0% {
+        text-shadow: 15px 0 10px var(--principal-secundaria);
+    }
+    50% {
+        text-shadow: -15px 0 15px var(--principal-secundaria);
+    }
+    100% {
+        text-shadow: 15px 0 10px var(--principal-secundaria);
+    }
+}
+
+@keyframes pulsar {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(.5); box-shadow: 0 0 30px black;
+    }
+    100% {
+        transform: scale(1);
+    }
+}

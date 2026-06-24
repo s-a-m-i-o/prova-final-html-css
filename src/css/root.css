@@ -1,0 +1,23 @@
+:root {
+    --preto:#000;
+    --branco:#fff;
+    --fundo:#382323;
+    --fundo-claro:#7A4A2A;
+    --principal:#B75D4D;
+    --principal-secundaria:#B99B4F;
+    --cor-clara:#F8E2D1;
+    --cor-textos:#F9F6E9;
+
+    --titulo-principal:"Black Ops One", system-ui;
+    --sub-titulo: "Noto Sans", sans-serif;
+    --textos:"Roboto", sans-serif;
+    --outros-textos:"Tangerine", cursive;
+    --links: "Noto Sans", sans-serif;
+
+    --espacamento:1rem;
+    --espaco-botao:10px 40px;
+    --espaco-section:10px 1rem;
+    --sombra-card:1px 2px 15px Black;
+    --sombra-item:1px 2px 2px #B99B4F;
+    --sombra-cor-principal: 5px 3px 5px #B75D4D;
+}

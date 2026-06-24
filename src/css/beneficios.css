@@ -1,0 +1,65 @@
+
+.beneficios {padding: var(--espaco-section);
+    background-color: var(--fundo-claro);
+    color: var(--preto);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.beneficios .cards {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    flex-direction: column;
+    gap: 10px;
+    background-color: var(--fundo);
+    padding: var(--espacamento);
+}
+
+.cards .card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid var(--cor-clara);
+    box-shadow: 0px 0px 13px var(--preto);
+    width: 100%;
+    max-width: 300px;    
+    min-width: 200px;
+}
+
+.cards .card img {
+    width: 150px;
+    height: auto;
+    border-radius: 50px 10px;
+    margin: 10px;
+}
+
+.card .descricao-card {
+    color: var(--branco);
+    text-align: center;
+    font-family: var(--textos);
+    letter-spacing: 1px;
+}
+
+.card .btn-card {
+    background-color: var(--principal-secundaria);
+    padding: var(--espaco-botao);
+    transition: all .5s ease-in-out;
+    border: 1px solid transparent;
+    margin: 10px;
+}
+
+.card .btn-card:hover {
+    transform: scale(1.5);
+    box-shadow: 0 2px 15px var(--preto);
+}
+
+@media (min-width:768px) {
+    .beneficios .cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
